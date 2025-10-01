@@ -9,28 +9,71 @@ import androidx.compose.material3.dynamicDarkColorScheme
 import androidx.compose.material3.dynamicLightColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 
 private val DarkColorScheme = darkColorScheme(
-    primary = Purple80,
-    secondary = PurpleGrey80,
-    tertiary = Pink80
+    primary = BlueAccent,
+    onPrimary = Color.White,
+    primaryContainer = DeepBlue,
+    onPrimaryContainer = LightBlue,
+    
+    secondary = Orange,
+    onSecondary = Color.White,
+    secondaryContainer = DeepOrange,
+    onSecondaryContainer = LightOrange,
+    
+    tertiary = Purple,
+    onTertiary = Color.White,
+    tertiaryContainer = DeepPurple,
+    onTertiaryContainer = LightPurple,
+    
+    error = Error,
+    onError = Color.White,
+    errorContainer = Color(0xFF93000A),
+    onErrorContainer = Color(0xFFFFDAD6),
+    
+    background = Color(0xFF121212),
+    onBackground = Color(0xFFE3F2FD),
+    surface = Color(0xFF1E1E1E),
+    onSurface = Color(0xFFE3F2FD),
+    surfaceVariant = DarkGrey,
+    onSurfaceVariant = LightGrey,
+    
+    outline = MediumGrey,
+    outlineVariant = BlueGrey
 )
 
 private val LightColorScheme = lightColorScheme(
-    primary = Purple40,
-    secondary = PurpleGrey40,
-    tertiary = Pink40
-
-    /* Other default colors to override
-    background = Color(0xFFFFFBFE),
-    surface = Color(0xFFFFFBFE),
+    primary = DeepBlue,
     onPrimary = Color.White,
+    primaryContainer = LightBlue,
+    onPrimaryContainer = Color(0xFF001D36),
+    
+    secondary = Orange,
     onSecondary = Color.White,
+    secondaryContainer = LightOrange,
+    onSecondaryContainer = Color(0xFF2D1600),
+    
+    tertiary = Purple,
     onTertiary = Color.White,
-    onBackground = Color(0xFF1C1B1F),
-    onSurface = Color(0xFF1C1B1F),
-    */
+    tertiaryContainer = LightPurple,
+    onTertiaryContainer = Color(0xFF1D1147),
+    
+    error = Error,
+    onError = Color.White,
+    errorContainer = Color(0xFFFFDAD6),
+    onErrorContainer = Color(0xFF410002),
+    
+    background = BackgroundStart,
+    onBackground = DarkGrey,
+    surface = Color.White,
+    onSurface = DarkGrey,
+    surfaceVariant = VeryLightGrey,
+    onSurfaceVariant = MediumGrey,
+    
+    outline = BlueGrey,
+    outlineVariant = LightGrey
 )
 
 @Composable
@@ -53,6 +96,7 @@ fun MyApplicationTheme(
     MaterialTheme(
         colorScheme = colorScheme,
         typography = Typography,
+        shapes = Shapes,
         content = content
     )
 }
